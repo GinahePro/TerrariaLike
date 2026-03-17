@@ -1,0 +1,56 @@
+{
+  "version": 8,
+  "configurePresets": [
+    {
+      "name": "Debug default",
+      "displayName": "Debug default",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_C_COMPILER": "clang",
+        "CMAKE_CXX_COMPILER": "clang++",
+        "SHIPPING_BUILD": false
+      }
+    },
+    {
+      "name": "Release default",
+      "displayName": "Release default",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_C_COMPILER": "clang",
+        "CMAKE_CXX_COMPILER": "clang++",
+        "SHIPPING_BUILD": false
+      }
+    },
+    {
+      "name": "Shipping default",
+      "displayName": "Shipping default",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_C_COMPILER": "clang",
+        "CMAKE_CXX_COMPILER": "clang++",
+        "SHIPPING_BUILD": true
+      }
+    },
+    {
+      "name": "Debug windows",
+      "inherits": "Debug default",
+      "displayName": "Debug windows",
+      "generator": "MinGW Makefiles"
+    },
+    {
+      "name": "Release windows",
+      "inherits": "Release default",
+      "displayName": "Release windows",
+      "generator": "MinGW Makefiles"
+    },
+    {
+      "name": "Shipping windows",
+      "inherits": "Shipping default",
+      "displayName": "Shipping windows",
+      "generator": "MinGW Makefiles"
+    }
+  ]
+}
