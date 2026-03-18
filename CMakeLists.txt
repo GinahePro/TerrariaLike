@@ -19,11 +19,13 @@ add_subdirectory(thirdparty/rlImgui)
 
 project(TerrariaLike)
 
-file(GLOB_RECURSE MY_SOURCE CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp")
-
 add_executable(
     TerrariaLike
-    "${MY_SOURCE}"
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/platform/main.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/gameLayer/assetManager.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/gameLayer/gameMain.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/gameLayer/helper.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/gameLayer/map.cpp"
 ) 
 
 target_link_libraries(
